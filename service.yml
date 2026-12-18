@@ -4,7 +4,7 @@ icon: mautic
 title: Mautic (buildable)
 from: mautic
 fromVersionConstraint: "^1.0.0"
-fromVersion: "1.1.7"
+fromVersion: "1.1.8"
 guidance: GUIDANCE.md
 
 labels:
@@ -15,8 +15,8 @@ labels:
 # Composer project, whose composer.lock pins Mautic.
 options:
 - version: '8.4'
-  tag: 8.4-r8
-  digest: sha256:9860fb22be422753d484d98902923499108fe8433fd47a1e9ac36fd8941d5727
+  tag: 8.4-r9
+  digest: sha256:9c3c3b78312b3566ea6b7f1018a6feaffbb46c3b5baf18ec6dd7f18e07f14f9d
   default: true
 
 build:
